@@ -6,7 +6,7 @@ description: Quais dados o Estime Ai trata, para quê, com quem e por quanto tem
 
 # Política de Privacidade
 
-_Última atualização: 11 de novembro de 2026_
+_Última atualização: 11 de dezembro de 2026_
 
 Esta política explica quais dados são tratados quando você usa o Estime Ai: este site e o app em [app.estimeai.com.br](https://app.estimeai.com.br). O Estime Ai é feito pela Cafezinho Labs, responsável pelo tratamento desses dados. Os termos de uso estão em [Termos de Uso](/termos).
 
@@ -33,8 +33,7 @@ Para funcionar, o app guarda:
 - **a mesa:** o nome ("Mesa" e um código, que o dono pode trocar), quem a criou (o identificador do dono), se as cartas estão viradas e as datas de criação e de atualização;
 - **quem está na mesa:** o identificador de cada participante e se ele vota ou só assiste;
 - **as tarefas:** o título, o link (se você colocar um), a estimativa final e as datas;
-- **os votos:** o valor da carta escolhida, junto com o nome e o identificador de quem votou;
-- **o cronômetro:** os minutos escolhidos e o tempo que falta.
+- **os votos:** o valor da carta escolhida, junto com o nome e o identificador de quem votou.
 
 **Qualquer pessoa com o link da mesa pode entrar nela e ver tudo isso.** Compartilhe o link só com o seu time e não coloque dados pessoais ou confidenciais nos títulos e links das tarefas.
 
@@ -44,7 +43,7 @@ Ao enviar uma sugestão, crítica ou relato de bug pelo app, guardamos o texto, 
 
 ## Dados guardados no seu aparelho
 
-- **No navegador** (armazenamento local): o seu identificador, a última mesa aberta e o tempo que falta no cronômetro. Eles ficam só no seu aparelho até você limpar os dados do navegador.
+- **No navegador** (armazenamento local): o seu identificador e a última mesa aberta. Eles ficam só no seu aparelho até você limpar os dados do navegador.
 - **Cookies do Google:** este site e o app usam cookies do Google Analytics para diferenciar visitantes, e os do Google AdSense para exibir e medir anúncios (veja "Serviços de terceiros").
 
 ## Serviços de terceiros

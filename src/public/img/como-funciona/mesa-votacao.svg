@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" role="img" aria-labelledby="t d">
   <title id="t">A mesa do Estime Ai durante uma votação</title>
-  <desc id="d">Tela do app com quem está na mesa à esquerda, a mensagem "Escolha sua carta!" no centro, as tarefas à direita e as cartas embaixo, com a carta 8 escolhida.</desc>
+  <desc id="d">Tela do app com quem está na mesa à esquerda, a tarefa em votação e a mensagem "Escolha sua carta!" no centro, as tarefas à direita e as cartas embaixo, com a carta 8 escolhida.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; fill: #262626; font-size: 14px; }
     .muted { fill: #8c8c8c; }
@@ -43,41 +43,31 @@
   <!-- page header -->
   <text x="24" y="132" class="bold" style="font-size:20px">Refinamento da Sprint 42</text>
   <text x="276" y="131" class="muted">criado por <tspan class="bold">você</tspan></text>
-  <text x="400" y="131">00:00</text>
-  <circle cx="450" cy="126" r="6.5" class="ic" stroke="#262626"/><path d="M450 125v4M450 122.5v.2" class="ic" stroke="#262626"/>
-  <circle cx="476" cy="126" r="6.5" class="ic" stroke="#1890ff"/><path d="M474 123v6l5-3z" fill="#1890ff"/>
-  <text x="488" y="131" class="link">Iniciar</text>
-  <use href="#chev" x="544" y="126" stroke="#1890ff"/>
-  <use href="#plus" x="574" y="126" stroke="#bfbfbf"/><text x="586" y="131" class="off">Adicionar 1 minuto</text>
-  <path d="M736 121a6 6 0 1 0 5 3M741 119v5h-5" class="ic" stroke="#bfbfbf"/><text x="750" y="131" class="off">Reiniciar</text>
-  <circle cx="824" cy="126" r="6.5" class="ic" stroke="#bfbfbf"/><path d="M821.5 123.5l5 5M826.5 123.5l-5 5" class="ic" stroke="#bfbfbf"/><text x="836" y="131" class="off">Parar</text>
-  <line x1="892" y1="117" x2="892" y2="135" stroke="#e8e8e8"/>
-  <text x="910" y="131" class="link">Minhas mesas</text>
-  <use href="#chev" x="1012" y="126" stroke="#1890ff"/>
-  <line x1="1034" y1="117" x2="1034" y2="135" stroke="#e8e8e8"/>
-  <text x="1050" y="131">Copiar link da mesa</text>
-  <rect x="1188.5" y="119.5" width="8" height="11" rx="1" class="ic" stroke="#1890ff"/>
-  <path d="M1192 117.5h7.5a1 1 0 0 1 1 1v10" class="ic" stroke="#1890ff"/>
+  <text x="803" y="131" text-anchor="end">Copiar link da mesa</text>
+  <g transform="translate(-377 0)"><rect x="1188.5" y="119.5" width="8" height="11" rx="1" class="ic" stroke="#1890ff"/><path d="M1192 117.5h7.5a1 1 0 0 1 1 1v10" class="ic" stroke="#1890ff"/></g>
+  <path d="M853 124h14l-3-3M867 129H853l3 3" class="ic" stroke="#1890ff"/>
+  <text x="966" y="131" text-anchor="end" class="link">Ficar assistindo</text>
+  <text x="1082" y="131" text-anchor="end" class="link">Minhas mesas</text>
+  <use href="#chev" x="1094" y="126" stroke="#1890ff"/>
+  <circle cx="1118" cy="122" r="5.5" class="ic" stroke="#1890ff"/><path d="M1116 129h4" class="ic" stroke="#1890ff"/>
+  <text x="1256" y="131" text-anchor="end" class="link">Faça uma sugestão</text>
   <line x1="0" y1="147" x2="1280" y2="147" class="ln"/>
 
   <!-- left side -->
-  <circle cx="44" cy="179" r="5.5" class="ic" stroke="#1890ff"/><path d="M42 186h4" class="ic" stroke="#1890ff"/>
-  <text x="58" y="184" class="link">Faça uma sugestão</text>
-  <path d="M52 225h14l-3-3M66 230H52l3 3" class="ic" stroke="#1890ff"/>
-  <text x="72" y="232" class="link">Ficar assistindo</text>
-  <text x="12" y="276" class="bold">Na mesa (4)</text>
-  <use href="#av" x="28" y="309"/><text x="28" y="314" text-anchor="middle" class="white">V</text><text x="52" y="314">Você</text>
-  <use href="#av" x="28" y="349"/><text x="28" y="354" text-anchor="middle" class="white">B</text><text x="52" y="354">Bruno</text>
-  <use href="#av" x="28" y="389"/><text x="28" y="394" text-anchor="middle" class="white">C</text><text x="52" y="394">Carla</text>
-  <use href="#av" x="28" y="429"/><text x="28" y="434" text-anchor="middle" class="white">D</text><text x="52" y="434">Diego</text>
-  <text x="12" y="478" class="bold">Assistindo (1)</text>
-  <use href="#av" x="28" y="511"/><text x="28" y="516" text-anchor="middle" class="white">P</text><text x="52" y="516">Paula</text>
+  <text x="12" y="180" class="bold">Na mesa (4)</text>
+  <use href="#av" x="28" y="213"/><text x="28" y="218" text-anchor="middle" class="white">V</text><text x="52" y="218">Você</text>
+  <use href="#av" x="28" y="253"/><text x="28" y="258" text-anchor="middle" class="white">B</text><text x="52" y="258">Bruno</text>
+  <use href="#av" x="28" y="293"/><text x="28" y="298" text-anchor="middle" class="white">C</text><text x="52" y="298">Carla</text>
+  <use href="#av" x="28" y="333"/><text x="28" y="338" text-anchor="middle" class="white">D</text><text x="52" y="338">Diego</text>
+  <text x="12" y="382" class="bold">Assistindo (1)</text>
+  <use href="#av" x="28" y="415"/><text x="28" y="420" text-anchor="middle" class="white">P</text><text x="52" y="420">Paula</text>
   <line x1="200" y1="147" x2="200" y2="660" class="ln"/>
 
   <!-- center -->
-  <rect x="444.5" y="352.5" width="292" height="112" fill="#ffffff" stroke="#f0f0f0"/>
-  <text x="590.5" y="410" text-anchor="middle" class="bold" style="font-size:28px">Escolha sua carta!</text>
-  <text x="590.5" y="438" text-anchor="middle" class="muted bold" style="font-size:15px">Restam 2 votos</text>
+  <rect x="404.5" y="336.5" width="372" height="140" fill="#ffffff" stroke="#f0f0f0"/>
+  <text x="590.5" y="374" text-anchor="middle" class="muted">Votando: <tspan class="bold">Login com Google</tspan></text>
+  <text x="590.5" y="418" text-anchor="middle" class="bold" style="font-size:28px">Escolha sua carta!</text>
+  <text x="590.5" y="450" text-anchor="middle" class="muted bold" style="font-size:15px">Restam 2 votos</text>
   <line x1="980" y1="147" x2="980" y2="660" class="ln"/>
 
   <!-- right side: tasks -->

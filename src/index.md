@@ -82,7 +82,7 @@ Sim. Cada pessoa escolhe se senta na mesa para votar ou se fica assistindo. É �
 
 ### Preciso instalar alguma coisa?
 
-Não. O Estime Ai funciona no navegador. Ele foi pensado para a tela do computador, que é onde a reunião do time costuma acontecer.
+Não. O Estime Ai funciona no navegador, no computador ou no celular. No celular, a mesa se divide em abas (Votação, Pessoas e Tarefas) e as cartas ficam numa barra fixa embaixo da tela.
 
 ### O que acontece com os dados da mesa?
 

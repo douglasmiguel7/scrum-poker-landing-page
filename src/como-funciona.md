@@ -7,7 +7,9 @@ description: Passo a passo para usar o Estime Ai, do link da mesa à estimativa 
 
 O Estime Ai é uma mesa de Scrum Poker no navegador. Cada pessoa do time abre o mesmo link, vota com uma carta em segredo e todos veem as cartas ao mesmo tempo. Nesta página, você encontra cada parte do app, na ordem em que costuma ser usada numa sessão.
 
-![A mesa do Estime Ai durante uma votação: quem está na mesa à esquerda, a mensagem "Escolha sua carta!" no centro, as tarefas à direita e as cartas embaixo](/img/como-funciona/mesa-votacao.svg)
+No computador, a mesa mostra tudo de uma vez: quem está na mesa, a votação e as tarefas. No celular, essas partes viram três abas, **Votação**, **Pessoas** e **Tarefas**, e as cartas ficam numa barra fixa embaixo da tela, que rola para o lado. As ações da mesa ficam no botão **"Copiar link"** e no menu **⋯**, ao lado do nome da mesa.
+
+![A mesa do Estime Ai durante uma votação: quem está na mesa à esquerda, a tarefa em votação e a mensagem "Escolha sua carta!" no centro, as tarefas à direita e as cartas embaixo](/img/como-funciona/mesa-votacao.svg)
 
 ## 1. Abrir uma mesa
 
@@ -50,13 +52,7 @@ Clique em **"Votar nesta"** na tarefa que o time vai estimar agora, para todos s
 
 Os votos ficam em segredo: o app mostra quantos votos ainda faltam, mas não o valor de ninguém. Isso evita a ancoragem, quando o primeiro número dito em voz alta puxa a opinião de todo mundo. Você pode trocar de carta enquanto as cartas não forem reveladas.
 
-## 6. Usar a contagem regressiva (opcional)
-
-O dono da mesa pode iniciar uma **contagem regressiva** de alguns minutos para a votação ou para a discussão de uma tarefa. Ela mantém a sessão no ritmo e evita que uma única história tome a reunião inteira. Dá para adicionar um minuto ou reiniciar a contagem.
-
-Inicie a contagem só quando todos estiverem na mesa: quem entra depois ou recarrega a página pode ver o tempo fora de sincronia.
-
-## 7. Revelar as cartas e ver o resultado
+## 6. Revelar as cartas e ver o resultado
 
 Quando todos que estão sentados na mesa votaram, aparece o botão **"Revelar cartas"**. Ao clicar, as cartas de todos aparecem ao mesmo tempo, junto com:
 
@@ -68,13 +64,13 @@ Quando todos que estão sentados na mesa votaram, aparece o botão **"Revelar ca
 
 Se os votos ficaram próximos, o time define a estimativa da tarefa. Se ficaram distantes, é hora de conversar: veja o guia [O que fazer quando os votos divergem](/guias/votos-divergentes).
 
-## 8. Registrar a estimativa e seguir
+## 7. Registrar a estimativa e seguir
 
 Clique em "Adicionar pontuação" na tarefa e digite a estimativa final. Ela fica marcada como votada, e o total de pontos da mesa é atualizado. Se o time quiser rever uma tarefa já estimada, é só clicar em **"Votar novamente"** nela.
 
 Clique em **"Iniciar nova votação"** para limpar as cartas e passar para a próxima tarefa.
 
-## 9. Sair da mesa
+## 8. Sair da mesa
 
 Ao clicar em **"Sair da mesa"**, os seus votos e a sua participação naquela mesa são apagados. A mesa continua existindo para os outros participantes.
 

@@ -47,7 +47,7 @@ Se o time já tem tarefas de referência (veja [Story points e a sequência de F
 
 ### Cuide do tempo
 
-Combine um limite por tarefa, por exemplo cinco minutos. A contagem regressiva do Estime Ai ajuda: quando o tempo acabar, o time decide entre votar mais uma vez, aceitar a estimativa mais alta ou deixar a tarefa de lado para o product owner detalhar melhor.
+Combine um limite por tarefa, por exemplo cinco minutos, e marque o tempo no celular ou no relógio. Quando o tempo acabar, o time decide entre votar mais uma vez, aceitar a estimativa mais alta ou deixar a tarefa de lado para o product owner detalhar melhor.
 
 Faça uma pausa a cada 45 minutos, mais ou menos. Estimativas feitas com o time cansado são piores, e a carta do café existe por um motivo.
 

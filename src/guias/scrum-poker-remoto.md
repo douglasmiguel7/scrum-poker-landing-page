@@ -38,7 +38,7 @@ Na discussão, chame as pessoas pelo nome: "Ana, você votou 8. O que considerou
 
 ### Tempo limitado e visível
 
-Reuniões remotas cansam mais rápido. Combine um tempo máximo por tarefa e use a contagem regressiva da mesa para todos verem quanto falta. Sessões de até uma hora, com pausa, costumam render mais do que uma tarde inteira.
+Reuniões remotas cansam mais rápido. Combine um tempo máximo por tarefa e peça para quem facilita marcar o tempo e avisar quando faltar um minuto. Sessões de até uma hora, com pausa, costumam render mais do que uma tarde inteira.
 
 ### Um lugar para as dúvidas pendentes
 
@@ -62,7 +62,7 @@ Se o time está espalhado por fusos muito diferentes, encontre uma janela curta 
 - Tarefas cadastradas na mesa antes da reunião, com o link para o card.
 - Product owner como espectador; time de desenvolvimento sentado na mesa.
 - Câmeras ligadas na discussão.
-- Tempo por tarefa combinado e contagem regressiva visível.
+- Tempo por tarefa combinado e alguém marcando o relógio.
 - Pausa a cada 45 minutos.
 
 Para o roteiro completo da sessão, veja [Como conduzir uma sessão de Scrum Poker](/guias/como-conduzir-uma-sessao).

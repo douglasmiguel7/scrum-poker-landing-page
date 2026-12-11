@@ -13,7 +13,7 @@
 - Sem cadastro: não pede e-mail nem senha; cada pessoa escolhe o nome que aparece na mesa.
 - Lista de tarefas da mesa, com título e link opcional (por exemplo, para o card no Jira), votadas uma a uma ou juntas.
 - Resultado da rodada com a quantidade de votos por carta, o total e a média.
-- Contagem regressiva para limitar o tempo de cada votação.
+- Funciona no computador e no celular; no celular, a mesa se divide em abas (Votação, Pessoas e Tarefas).
 - Várias mesas, uma por time, e envio de sugestões e relatos de bug pelo próprio app.
 
 ## Guias
