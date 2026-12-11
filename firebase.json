@@ -2,10 +2,12 @@
   "hosting": {
     "public": "dist",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-    "rewrites": [
+    "cleanUrls": true,
+    "redirects": [
       {
-        "source": "**",
-        "destination": "/index.html"
+        "regex": "^/tables/([0-9a-f-]+)$",
+        "destination": "https://app.estimeai.com.br/tables/:1",
+        "type": 301
       }
     ]
   }
