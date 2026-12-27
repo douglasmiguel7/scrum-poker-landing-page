@@ -51,6 +51,18 @@ export default defineConfig({
       gtag('config', 'G-5613K0J7FR');`,
     ],
   ],
+  // One canonical address per page (without www, .html or index), so Google
+  // doesn't treat www.estimeai.com.br and the clean URLs as duplicates.
+  transformPageData(pageData) {
+    const path = pageData.relativePath
+      .replace(/(^|\/)index\.md$/, '$1')
+      .replace(/\.md$/, '')
+    pageData.frontmatter.head ??= []
+    pageData.frontmatter.head.push([
+      'link',
+      { rel: 'canonical', href: `https://estimeai.com.br/${path}` },
+    ])
+  },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     logo: '/favicon.png',
